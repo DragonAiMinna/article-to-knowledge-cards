@@ -1,0 +1,13 @@
+interface:
+  display_name: "知识卡片生成器"
+  short_description: "把文章或 Markdown/TXT 拆成 5～8 张一卡一点的知识卡片，可用作复习材料"
+  default_prompt: |
+    使用 $make-knowledge-cards 把下面的内容整理成知识卡片。
+
+    要求：
+    - 首选用户粘贴的正文；若用户给的是本地 .md/.txt 路径，先读取再处理。
+    - 每张卡只讲一个知识点，包含标题、核心知识、简明解释、例子或自测问题。
+    - 只使用原文已有的信息，不补充背景、数据或案例；作者的主观判断标注为作者观点。
+    - 原文信息量不足时少做几张并说明原因，不要凑满 5～8 张。
+policy:
+  allow_implicit_invocation: true
